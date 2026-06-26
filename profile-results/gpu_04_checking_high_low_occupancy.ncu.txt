@@ -1,0 +1,80 @@
+==PROF== Connected to process 516402 (/home/rmk/dev/pub/ai-sys1/workload_optimized_trick/new/workload_optimized_trick_github/build-gpu/bin/gpu_04_checking_high_low_occupancy)
+==PROF== Profiling "analyze_high_low_kernel" - 0: 0%....50%....100% - 40 passes
+
+================ MASK 0 ================
+mask hex              = 0xF0F0F00F
+mask bits             = 11110000111100001111000000001111
+high mask             = 11110000111100001111000011110000
+high region bits      = 11110000111100001111000000000000
+low mask              = 00001111000011110000111100001111
+low region bits       = 00000000000000000000000000001111
+high_count            = 12
+low_count             = 4
+total_count           = 16 / 32
+High region has HIGH occupancy
+Low region has LOW occupancy
+Occupancy is skewed toward high region
+
+================ MASK 1 ================
+mask hex              = 0xABCD1234
+mask bits             = 10101011110011010001001000110100
+high mask             = 11110000111100001111000011110000
+high region bits      = 10100000110000000001000000110000
+low mask              = 00001111000011110000111100001111
+low region bits       = 00001011000011010000001000000100
+high_count            = 7
+low_count             = 8
+total_count           = 15 / 32
+No special high/low occupancy condition triggered
+
+================ MASK 2 ================
+mask hex              = 0xF
+mask bits             = 00000000000000000000000000001111
+high mask             = 11110000111100001111000011110000
+high region bits      = 00000000000000000000000000000000
+low mask              = 00001111000011110000111100001111
+low region bits       = 00000000000000000000000000001111
+high_count            = 0
+low_count             = 4
+total_count           = 4 / 32
+Low region has LOW occupancy
+
+================ MASK 3 ================
+mask hex              = 0xF0F0F0F0
+mask bits             = 11110000111100001111000011110000
+high mask             = 11110000111100001111000011110000
+high region bits      = 11110000111100001111000011110000
+low mask              = 00001111000011110000111100001111
+low region bits       = 00000000000000000000000000000000
+high_count            = 16
+low_count             = 0
+total_count           = 16 / 32
+High region has HIGH occupancy
+Low region has LOW occupancy
+Occupancy is skewed toward high region
+
+================ MASK 4 ================
+mask hex              = 0xFFFFFFFF
+mask bits             = 11111111111111111111111111111111
+high mask             = 11110000111100001111000011110000
+high region bits      = 11110000111100001111000011110000
+low mask              = 00001111000011110000111100001111
+low region bits       = 00001111000011110000111100001111
+high_count            = 16
+low_count             = 16
+total_count           = 32 / 32
+High region has HIGH occupancy
+
+================ MASK 5 ================
+mask hex              = 0x0
+mask bits             = 00000000000000000000000000000000
+high mask             = 11110000111100001111000011110000
+high region bits      = 00000000000000000000000000000000
+low mask              = 00001111000011110000111100001111
+low region bits       = 00000000000000000000000000000000
+high_count            = 0
+low_count             = 0
+total_count           = 0 / 32
+Low region has LOW occupancy
+==PROF== Disconnected from process 516402
+==PROF== Report: /home/rmk/dev/pub/ai-sys1/workload_optimized_trick/new/workload_optimized_trick_github/profile-results/gpu_04_checking_high_low_occupancy.ncu-rep

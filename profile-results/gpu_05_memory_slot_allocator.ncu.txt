@@ -1,0 +1,94 @@
+==PROF== Connected to process 516483 (/home/rmk/dev/pub/ai-sys1/workload_optimized_trick/new/workload_optimized_trick_github/build-gpu/bin/gpu_05_memory_slot_allocator)
+==PROF== Profiling "analyze_memory_slots_kernel" - 0: 0%....50%....100% - 40 passes
+
+================ MEMORY BITMAP 0 ================
+occupied                         : 11110000111100000000000000001111
+free all                         : 00001111000011111111111111110000
+lower nibbles mask               : 00001111000011110000111100001111
+free low                         : 00001111000011110000111100000000
+higher nibbles mask              : 11110000111100001111000011110000
+free high                        : 00000000000000001111000011110000
+free low count                   : 12
+free high count                  : 8
+total free count                 : 20 / 32
+first free low slot              : 8
+first free high slot             : 4
+There is free capacity in low slots
+There is free capacity in high slots
+
+================ MEMORY BITMAP 1 ================
+occupied                         : 11111111111111111111111111111111
+free all                         : 00000000000000000000000000000000
+lower nibbles mask               : 00001111000011110000111100001111
+free low                         : 00000000000000000000000000000000
+higher nibbles mask              : 11110000111100001111000011110000
+free high                        : 00000000000000000000000000000000
+free low count                   : 0
+free high count                  : 0
+total free count                 : 0 / 32
+first free low slot              : -1
+first free high slot             : -1
+Low slots are fully occupied
+High slots are fully occupied
+
+================ MEMORY BITMAP 2 ================
+occupied                         : 00000000000000000000000000000000
+free all                         : 11111111111111111111111111111111
+lower nibbles mask               : 00001111000011110000111100001111
+free low                         : 00001111000011110000111100001111
+higher nibbles mask              : 11110000111100001111000011110000
+free high                        : 11110000111100001111000011110000
+free low count                   : 16
+free high count                  : 16
+total free count                 : 32 / 32
+first free low slot              : 0
+first free high slot             : 4
+There is free capacity in low slots
+There is free capacity in high slots
+
+================ MEMORY BITMAP 3 ================
+occupied                         : 00001111000011110000111100001111
+free all                         : 11110000111100001111000011110000
+lower nibbles mask               : 00001111000011110000111100001111
+free low                         : 00000000000000000000000000000000
+higher nibbles mask              : 11110000111100001111000011110000
+free high                        : 11110000111100001111000011110000
+free low count                   : 0
+free high count                  : 16
+total free count                 : 16 / 32
+first free low slot              : -1
+first free high slot             : 4
+Low slots are fully occupied
+There is free capacity in high slots
+
+================ MEMORY BITMAP 4 ================
+occupied                         : 11110000111100001111000011110000
+free all                         : 00001111000011110000111100001111
+lower nibbles mask               : 00001111000011110000111100001111
+free low                         : 00001111000011110000111100001111
+higher nibbles mask              : 11110000111100001111000011110000
+free high                        : 00000000000000000000000000000000
+free low count                   : 16
+free high count                  : 0
+total free count                 : 16 / 32
+first free low slot              : 0
+first free high slot             : -1
+There is free capacity in low slots
+High slots are fully occupied
+
+================ MEMORY BITMAP 5 ================
+occupied                         : 10101010101010100101010101010101
+free all                         : 01010101010101011010101010101010
+lower nibbles mask               : 00001111000011110000111100001111
+free low                         : 00000101000001010000101000001010
+higher nibbles mask              : 11110000111100001111000011110000
+free high                        : 01010000010100001010000010100000
+free low count                   : 8
+free high count                  : 8
+total free count                 : 16 / 32
+first free low slot              : 1
+first free high slot             : 5
+There is free capacity in low slots
+There is free capacity in high slots
+==PROF== Disconnected from process 516483
+==PROF== Report: /home/rmk/dev/pub/ai-sys1/workload_optimized_trick/new/workload_optimized_trick_github/profile-results/gpu_05_memory_slot_allocator.ncu-rep

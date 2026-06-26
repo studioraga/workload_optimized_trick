@@ -1,0 +1,82 @@
+==PROF== Connected to process 516565 (/home/rmk/dev/pub/ai-sys1/workload_optimized_trick/new/workload_optimized_trick_github/build-gpu/bin/gpu_06_gpu_style_active_lane_mask)
+==PROF== Profiling "analyze_active_lane_masks_ker..." - 0: 0%....50%....100% - 41 passes
+==PROF== Profiling "warp_ballot_demo_kernel" - 1: 0%....50%....100% - 40 passes
+
+================ DIRECT MASK 0 ================
+active lanes      : 11111111000000001111000000001111
+upper mask        : 11110000111100001111000011110000
+upper group       : 11110000000000001111000000000000 count=8
+lower mask        : 00001111000011110000111100001111
+lower group       : 00001111000000000000000000001111 count=8
+total active      : 16 / 32
+Upper and lower lane groups are balanced
+
+================ DIRECT MASK 1 ================
+active lanes      : 11110000111100001111000011110000
+upper mask        : 11110000111100001111000011110000
+upper group       : 11110000111100001111000011110000 count=16
+lower mask        : 00001111000011110000111100001111
+lower group       : 00000000000000000000000000000000 count=0
+total active      : 16 / 32
+Upper lane groups have high activity
+Lower lane groups have low activity
+Activity is skewed toward upper lane groups
+
+================ DIRECT MASK 2 ================
+active lanes      : 00001111000011110000111100001111
+upper mask        : 11110000111100001111000011110000
+upper group       : 00000000000000000000000000000000 count=0
+lower mask        : 00001111000011110000111100001111
+lower group       : 00001111000011110000111100001111 count=16
+total active      : 16 / 32
+Activity is skewed toward lower lane groups
+
+================ DIRECT MASK 3 ================
+active lanes      : 11111111111111111111111111111111
+upper mask        : 11110000111100001111000011110000
+upper group       : 11110000111100001111000011110000 count=16
+lower mask        : 00001111000011110000111100001111
+lower group       : 00001111000011110000111100001111 count=16
+total active      : 32 / 32
+Upper lane groups have high activity
+Upper and lower lane groups are balanced
+
+================ DIRECT MASK 4 ================
+active lanes      : 00000000000000000000000000000000
+upper mask        : 11110000111100001111000011110000
+upper group       : 00000000000000000000000000000000 count=0
+lower mask        : 00001111000011110000111100001111
+lower group       : 00000000000000000000000000000000 count=0
+total active      : 0 / 32
+Lower lane groups have low activity
+Upper and lower lane groups are balanced
+
+================ DIRECT MASK 5 ================
+active lanes      : 00000000000000000000000000001111
+upper mask        : 11110000111100001111000011110000
+upper group       : 00000000000000000000000000000000 count=0
+lower mask        : 00001111000011110000111100001111
+lower group       : 00000000000000000000000000001111 count=4
+total active      : 4 / 32
+Lower lane groups have low activity
+Activity is skewed toward lower lane groups
+
+================ DIRECT MASK 6 ================
+active lanes      : 11111111111111110000000000000000
+upper mask        : 11110000111100001111000011110000
+upper group       : 11110000111100000000000000000000 count=8
+lower mask        : 00001111000011110000111100001111
+lower group       : 00001111000011110000000000000000 count=8
+total active      : 16 / 32
+Upper and lower lane groups are balanced
+
+================ WARP BALLOT GENERATED MASK ================
+active lanes      : 11111111000000001111000000001111
+upper mask        : 11110000111100001111000011110000
+upper group       : 11110000000000001111000000000000 count=8
+lower mask        : 00001111000011110000111100001111
+lower group       : 00001111000000000000000000001111 count=8
+total active      : 16 / 32
+Upper and lower lane groups are balanced
+==PROF== Disconnected from process 516565
+==PROF== Report: /home/rmk/dev/pub/ai-sys1/workload_optimized_trick/new/workload_optimized_trick_github/profile-results/gpu_06_gpu_style_active_lane_mask.ncu-rep

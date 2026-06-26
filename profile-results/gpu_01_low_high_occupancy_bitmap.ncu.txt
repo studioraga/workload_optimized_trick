@@ -1,0 +1,92 @@
+==PROF== Connected to process 516150 (/home/rmk/dev/pub/ai-sys1/workload_optimized_trick/new/workload_optimized_trick_github/build-gpu/bin/gpu_01_low_high_occupancy_bitmap)
+==PROF== Profiling "split_low_high_nibbles_kernel" - 0: 0%....50%....100% - 40 passes
+============================================================
+case index    = 0
+lane hex      = 0xABCD1234
+lane bits     = 10101011110011010001001000110100
+high mask     = 11110000111100001111000011110000
+high result   = 10100000110000000001000000110000   hex=0xA0C01030
+low mask      = 00001111000011110000111100001111
+low result    = 00001011000011010000001000000100   hex=0xB0D0204
+high bit cnt  = 7
+low bit cnt   = 8
+total bit cnt = 15
+============================================================
+case index    = 1
+lane hex      = 0xF0F0F0F0
+lane bits     = 11110000111100001111000011110000
+high mask     = 11110000111100001111000011110000
+high result   = 11110000111100001111000011110000   hex=0xF0F0F0F0
+low mask      = 00001111000011110000111100001111
+low result    = 00000000000000000000000000000000   hex=0x0
+high bit cnt  = 16
+low bit cnt   = 0
+total bit cnt = 16
+============================================================
+case index    = 2
+lane hex      = 0xF0F0F0F
+lane bits     = 00001111000011110000111100001111
+high mask     = 11110000111100001111000011110000
+high result   = 00000000000000000000000000000000   hex=0x0
+low mask      = 00001111000011110000111100001111
+low result    = 00001111000011110000111100001111   hex=0xF0F0F0F
+high bit cnt  = 0
+low bit cnt   = 16
+total bit cnt = 16
+============================================================
+case index    = 3
+lane hex      = 0xFFFFFFFF
+lane bits     = 11111111111111111111111111111111
+high mask     = 11110000111100001111000011110000
+high result   = 11110000111100001111000011110000   hex=0xF0F0F0F0
+low mask      = 00001111000011110000111100001111
+low result    = 00001111000011110000111100001111   hex=0xF0F0F0F
+high bit cnt  = 16
+low bit cnt   = 16
+total bit cnt = 32
+============================================================
+case index    = 4
+lane hex      = 0x0
+lane bits     = 00000000000000000000000000000000
+high mask     = 11110000111100001111000011110000
+high result   = 00000000000000000000000000000000   hex=0x0
+low mask      = 00001111000011110000111100001111
+low result    = 00000000000000000000000000000000   hex=0x0
+high bit cnt  = 0
+low bit cnt   = 0
+total bit cnt = 0
+============================================================
+case index    = 5
+lane hex      = 0x12345678
+lane bits     = 00010010001101000101011001111000
+high mask     = 11110000111100001111000011110000
+high result   = 00010000001100000101000001110000   hex=0x10305070
+low mask      = 00001111000011110000111100001111
+low result    = 00000010000001000000011000001000   hex=0x2040608
+high bit cnt  = 8
+low bit cnt   = 5
+total bit cnt = 13
+============================================================
+case index    = 6
+lane hex      = 0xAAAAAAAA
+lane bits     = 10101010101010101010101010101010
+high mask     = 11110000111100001111000011110000
+high result   = 10100000101000001010000010100000   hex=0xA0A0A0A0
+low mask      = 00001111000011110000111100001111
+low result    = 00001010000010100000101000001010   hex=0xA0A0A0A
+high bit cnt  = 8
+low bit cnt   = 8
+total bit cnt = 16
+============================================================
+case index    = 7
+lane hex      = 0x55555555
+lane bits     = 01010101010101010101010101010101
+high mask     = 11110000111100001111000011110000
+high result   = 01010000010100000101000001010000   hex=0x50505050
+low mask      = 00001111000011110000111100001111
+low result    = 00000101000001010000010100000101   hex=0x5050505
+high bit cnt  = 8
+low bit cnt   = 8
+total bit cnt = 16
+==PROF== Disconnected from process 516150
+==PROF== Report: /home/rmk/dev/pub/ai-sys1/workload_optimized_trick/new/workload_optimized_trick_github/profile-results/gpu_01_low_high_occupancy_bitmap.ncu-rep

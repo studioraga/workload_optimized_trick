@@ -1,0 +1,56 @@
+==PROF== Connected to process 516235 (/home/rmk/dev/pub/ai-sys1/workload_optimized_trick/new/workload_optimized_trick_github/build-gpu/bin/gpu_02_occupancy_of_low_and_high_nibbles)
+==PROF== Profiling "analyze_occupancy_kernel" - 0: 0%....50%....100% - 40 passes
+
+------ LANE 1 ------
+lane hex          = 0xF0F00000
+lane bits         = 11110000111100000000000000000000
+high mask         = 11110000111100001111000011110000
+high occupied     = 11110000111100000000000000000000
+count             = 8
+low mask          = 00001111000011110000111100001111
+low occupied      = 00000000000000000000000000000000
+count             = 0
+total occupied    = 8 / 32
+Occupancy level   = LOW
+More occupancy in HIGH nibbles
+
+------ LANE 2 ------
+lane hex          = 0xF0F
+lane bits         = 00000000000000000000111100001111
+high mask         = 11110000111100001111000011110000
+high occupied     = 00000000000000000000000000000000
+count             = 0
+low mask          = 00001111000011110000111100001111
+low occupied      = 00000000000000000000111100001111
+count             = 8
+total occupied    = 8 / 32
+Occupancy level   = LOW
+More occupancy in LOW nibbles
+
+------ LANE 3 ------
+lane hex          = 0xFFFFFFFF
+lane bits         = 11111111111111111111111111111111
+high mask         = 11110000111100001111000011110000
+high occupied     = 11110000111100001111000011110000
+count             = 16
+low mask          = 00001111000011110000111100001111
+low occupied      = 00001111000011110000111100001111
+count             = 16
+total occupied    = 32 / 32
+Occupancy level   = HIGH
+HIGH and LOW occupancy are balanced
+
+------ LANE 4 ------
+lane hex          = 0x3
+lane bits         = 00000000000000000000000000000011
+high mask         = 11110000111100001111000011110000
+high occupied     = 00000000000000000000000000000000
+count             = 0
+low mask          = 00001111000011110000111100001111
+low occupied      = 00000000000000000000000000000011
+count             = 2
+total occupied    = 2 / 32
+Occupancy level   = LOW
+More occupancy in LOW nibbles
+==PROF== Disconnected from process 516235
+==PROF== Report: /home/rmk/dev/pub/ai-sys1/workload_optimized_trick/new/workload_optimized_trick_github/profile-results/gpu_02_occupancy_of_low_and_high_nibbles.ncu-rep
